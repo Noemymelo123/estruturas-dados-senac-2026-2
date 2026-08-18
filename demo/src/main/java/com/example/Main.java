@@ -1,16 +1,12 @@
 package com.example;
 
+import javax.swing.JOptionPane;
+
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Hello world!");
+        MediaNotas media = new MediaNotas();
+        media.calcularMedia();
 
-        calculateSum(5, 10, "Danilo");
-        calculateSum(60, 9, "Sampaio");
     }
-
-  public static void calculateSum(int a, int b, String userName) {
-        System.out.println(a + b + " " + userName);
-    }  
-
 
 }
